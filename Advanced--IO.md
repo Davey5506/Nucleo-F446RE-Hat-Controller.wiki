@@ -1,0 +1,1 @@
+The Hat Controller library contains controls for various alternate functions that are supported by the Nucleo-F446RE.
