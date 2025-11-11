@@ -1,0 +1,8 @@
+Welcome to the NucleoST32F446RE-Hat-Controller wiki!<br>
+This wiki contains code references and other information that is necessary to effectively use the Hat Controller library.<br>
+The wiki is split into sections that cover functions and structures sorted by use.
+- [Advanced IO](url)
+- [GPIO](url)
+- [Seven Segment Display](url)
+- [Timers](url)
+- [Miscellanious](url)
