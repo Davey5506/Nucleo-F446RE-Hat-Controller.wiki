@@ -40,3 +40,25 @@ Sets desired ADC to trigger an interrupt when it finishes measuring an analog in
 Gets the voltage level measured from an ADC.<br>
 **Parameters: ADCx** -- Address of the ADC that the measurement is coming from.<br>
 **Returns:** An unsigned integer between 0 and 4095, to represent a voltage between 0V and 3.3V.<br><br>
+
+### Type Definitions
+`typedef struct ULTRA_SOUND_t`<br>
+Structure holding GPIO port addresses and pin numbers of the Ultrasonic Sensor header.<br>
+**Members**<br>
+`GPIO_TypeDef* TRIG_PORT`<br>
+Address of the GPIO port that is connected to the trigger pin.<br>
+`uint8_t TRIG_PIN`<br>
+Pin number of the trigger pin.<br>
+`GPIO_TypeDef* ECHO_PORT`<br>
+Address of the GPIO port that is connected to the echo pin.<br>
+`uint8_t ECHO_PIN`<br>
+Pin number of the echo pin.<br><br>
+
+`typedef struct SERVO_t`<br>
+Structure holding the GPIO port address and pin numbers for a servo.<br>
+`GPIO_TypeDef* SERVO_PIN_PORT`<br>
+Address of the GPIO port that the servo pins are connected too.<br>
+`uint8_t SERVO_PWM_PIN`<br>
+Pin number of the servo signal pin.<br>
+`uint8_t SERVO_FEEDBACK_PIN`<br>
+Pin number of the servo feedback pin.<br><br>
