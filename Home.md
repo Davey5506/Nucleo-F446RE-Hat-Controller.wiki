@@ -3,6 +3,6 @@ This wiki contains code references and other information that is necessary to ef
 The wiki is split into sections that cover functions and structures sorted by use.
 - [Advanced IO](https://github.com/Davey5506/Nucleo-F446RE-Hat-Controller/wiki/Advanced--IO)
 - [GPIO](url)
-- [Seven Segment Display](url)
+- [Seven Segment Display](https://github.com/Davey5506/Nucleo-F446RE-Hat-Controller/wiki/Seven-Segment-Display-(SSD))
 - [Timers](url)
 - [Miscellanious](url)
