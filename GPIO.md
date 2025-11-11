@@ -20,7 +20,10 @@ Sets the pull direction of a target pin.<br>
 **Parameters:**<br>
 * **GPIOx** -- GPIO port that the target pin is connected too.
 * **pin** -- Index of the target pin.
-* **pull** -- Pull direction of the target pin.<br><br>
+* **pull** -- Pull direction of the target pin.<br>
+>[!IMPORTANT]
+>This function only works properly when the target pin is set to be an input.
+<br>
 
 ### `void set_output_type(GPIO_TypeDef* GPIOx, uint8_t pin, PIN_OUTPUT_TYPE type);`<br>
 Set the behavior of a target output pin.<br>
@@ -76,3 +79,25 @@ Represents the state of a GPIO pin.<br>
 
 `LOW`<br>
 >Represents a Binary '0'.<br>
+
+## Enumerations
+### `enum PIN_MODE`
+Represents the operating mode of a GPIO pin.<br>
+**Values**<br>
+`INPUT`<br>
+`OUTPUT`<br>
+`AF`<br>
+`ANALOG`<br>
+
+### `enum PIN_PULL`
+Represent the direction of a GPIO pins pull resistor.<br>
+**Values**<br>
+`NO_PULL`<br>
+`PULL_UP`<br>
+`PULL_DOWN`<br>
+
+### `enum PIN_OUTPUT_TYPE`
+Represent the output behavior of a GPIO pin.<br>
+**Values**<br>
+`PUSH_PULL`<br>
+`OPEN_DRAIN`<br>
