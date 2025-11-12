@@ -23,22 +23,22 @@ Activates and configures dedicated pins for use with either a continuous or posi
 ### `void init_adc(ADC_TypeDef* ADCx, uint8_t channel);`<br>
 Activates and configures an ADC of the users choice.<br>
 **Parameters:**
-* **ADCx** -- Address of the ADC being activated.
-* **channel** -- The channel of the ADC to be monitored.<br><br>
+* `ADCx` -- Address of the ADC being activated.
+* `channel` -- The channel of the ADC to be monitored.<br><br>
 
 ### `void adc_swtstart(ADC_TypeDef* ADCx);`<br>
 Starts one time measurement of target analog input.<br>
-**Parameters: ADCx** -- Address of the ADC measuring the analog input.<br><br>
+**Parameters:** `ADCx` -- Address of the ADC measuring the analog input.<br><br>
 
 ### `void init_adc_interrupt(ADC_TypeDef* ADCx, uint8_t priority);`<br>
 Sets desired ADC to trigger an interrupt when it finishes measuring an analog input.
-**Parameters:**<br>
-* **ADCx** -- ADC that will trigger the interrupt.
-* **priority** -- Priority that the interrupt will take.<br><br>
+**Parameters:**
+* `ADCx` -- ADC that will trigger the interrupt.
+* `priority` -- Priority that the interrupt will take.<br><br>
 
 ### `uint16_t read_adc(ADC_TypeDef* ADCx);`<br>
 Gets the voltage level measured from an ADC.<br>
-**Parameters: ADCx** -- Address of the ADC that the measurement is coming from.<br>
+**Parameters:** `ADCx` -- Address of the ADC that the measurement is coming from.<br>
 **Returns:** An unsigned integer between 0 and 4095, to represent a voltage between 0V and 3.3V.<br><br>
 
 ## Type Definitions
