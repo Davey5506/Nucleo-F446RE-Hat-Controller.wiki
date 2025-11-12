@@ -5,10 +5,10 @@ The hat that the Hat Controller library is intended to used with is equipped wit
 ## Functions
 ### `void init_ssd(uint16_t reload_time)`
 Activates and configures timer 7 and GPIO pins that are connected to the SSD.<br>
-**Parameters: reload_time** -- Amount of time spent displaying a single digit, with 0.1ms precision.<br>
+**Parameters:** `reload_time` -- Amount of time spent displaying a single digit, with 0.1ms precision.<br>
 
 ### `display_num(uint16_t num, uint8_t decimal_place)`
 Displays a number to the SSD.
 **Parameters:**<br>
-* **num** -- Number to be displayed to the SSD.
-* **decimal_place** -- The position of the decimal point on the SSD.<br>
+* `num` -- Number to be displayed to the SSD.
+* `decimal_place` -- The position of the decimal point on the SSD.<br>
